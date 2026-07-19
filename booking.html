@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>OptiCare+ · Booking</title>
+    <link rel="stylesheet" href="faafo.css" />
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%230E7C86'/><path d='M22 38 L38 38 L38 42 L32 42 L32 60 L28 60 L28 42 L22 42 L22 38z M62 38 L78 38 L78 42 L72 42 L72 60 L68 60 L68 42 L62 42 L62 38z M42 44 L58 44 L58 48 L42 48 L42 44z' fill='%23F9F6F0'/></svg>" />
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <span class="logo-icon">👁️</span>
+            <span class="logo-text">dhaqtarka indhaha<span class="logo-accent">+</span></span>
+        </div>
+        <nav aria-label="Main navigation">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="booking.html" class="active">Booking</a></li>
+                <li><a href="help.html">Help</a></li>
+                <li><a href="about.html">About</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+
+        <div class="booking-form-wrapper">
+            <h2>Book an Appointment</h2>
+            <p class="subtitle">Fill in your details and we'll confirm your slot</p>
+
+            <form action="#" method="POST" novalidate>
+                <div class="form-group">
+                    <label for="fullname">Full Name *</label>
+                    <input type="text" id="fullname" name="fullname" required placeholder="e.g. Ahmed Ali" />
+                </div>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="phone">Phone *</label>
+                        <input type="tel" id="phone" name="phone" required placeholder="+252 61 234 5678" pattern="[\+\d\s\-]{7,15}" />
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email *</label>
+                        <input type="email" id="email" name="email" required placeholder="you@example.com" />
+                    </div>
+                </div>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="date">Preferred Date *</label>
+                        <input type="date" id="date" name="date" required min="2026-07-16" max="2026-09-30" />
+                    </div>
+                    <div class="form-group">
+                        <label for="time">Preferred Time *</label>
+                        <input type="time" id="time" name="time" required />
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label for="service">Service *</label>
+                    <select id="service" name="service" required>
+                        <option value="">— Select a service —</option>
+                        <option value="eye-exam">Eye Exam</option>
+                        <option value="contact-lens">Contact Lens Fitting</option>
+                        <option value="lasik">LASIK Consultation</option>
+                        <option value="frame-fitting">Frame Fitting</option>
+                        <option value="children-checkup">Children's Checkup</option>
+                    </select>
+                </div>
+                <fieldset>
+                    <legend>Gender</legend>
+                    <div class="radio-group">
+                        <label><input type="radio" name="gender" value="male" required /> Male</label>
+                        <label><input type="radio" name="gender" value="female" /> Female</label>
+                        <label><input type="radio" name="gender" value="other" /> Other</label>
+                        <label><input type="radio" name="gender" value="prefer-not" /> Prefer not to say</label>
+                    </div>
+                </fieldset>
+                <fieldset>
+                    <legend>Reason for Visit / Preferences</legend>
+                    <div class="checkbox-group">
+                        <label><input type="checkbox" name="reason" value="routine" /> Routine Checkup</label>
+                        <label><input type="checkbox" name="reason" value="vision-correction" /> Vision Correction</label>
+                        <label><input type="checkbox" name="reason" value="frame-shopping" /> Frame Shopping</label>
+                        <label><input type="checkbox" name="reason" value="follow-up" /> Follow-up Visit</label>
+                    </div>
+                </fieldset>
+                <div class="form-group">
+                    <label for="comments">Additional Comments</label>
+                    <textarea id="comments" name="comments" placeholder="Any special requests or notes..."></textarea>
+                </div>
+                <button type="submit" class="submit-btn">📅 Book Appointment</button>
+
+            </form>
+        </div>
+
+    </main>
+    <footer>
+        <div class="footer-inner">
+            <div class="footer-contact">
+                <p><strong>OptiCare+ Clinic</strong><br />123 Vision Blvd, Eye City<br />📞 +252 61-7708565<br />✉️ xaynoshcabdi@gmail.com</p>
+            </div>
+            <div class="footer-social">
+                <a href="#" aria-label="Facebook">📘</a>
+                <a href="#" aria-label="Instagram">📸</a>
+                <a href="#" aria-label="Twitter">🐦</a>
+                <a href="#" aria-label="YouTube">▶️</a>
+            </div>
+            <div class="footer-copy">
+                &copy; 2025 OptiCare+ · Maxamed Cabdi Maxamed · C1250114
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
